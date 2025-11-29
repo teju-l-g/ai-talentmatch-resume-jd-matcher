@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.zip
+*.log
+.DS_Store
+.env
+Dataset/
+merged_resume_dataset.csv
+prepared_resume_dataset.csv
+screening_results.csv
